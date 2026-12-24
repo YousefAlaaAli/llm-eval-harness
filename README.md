@@ -6,6 +6,13 @@ LLM answers are hard to score automatically, because a correct answer can be wri
 
 **Status:** work in progress.
 
+- [x] Sampling (50 dev / 50 test)
+- [x] Answer generation with both prompts
+- [x] Exact match on dev
+- [ ] Manual labeling
+- [ ] LLM judge
+- [ ] Final evaluation on test
+
 ## Setup
 
 Requires Python 3.11+ and a Gemini API key from Google AI Studio.
@@ -25,7 +32,7 @@ Create a `.env` file in the project root:
 GEMINI_API_KEY=your_key_here
 ```
 
-Run the notebooks in `notebooks/` in order. The answer files are already in `results/`.
+Run the notebooks in order: `01_sampling`, `02_answers`, `03_exact_match`. The answer files are already in `results/`.
 
 ## Methodology
 
@@ -43,13 +50,19 @@ Run the notebooks in `notebooks/` in order. The answer files are already in `res
 
 > Answer with only the name or fact asked for, with no explanation. If you are not sure, answer with 'I don't know'.
 
-**Planned evaluation:** normalized exact match with aliases, manual labels on 40 blind outputs, and an LLM judge. The judge will be compared with the manual labels using a confusion matrix, precision, recall, F1, and Cohen's kappa.
+**Exact match:** answers and aliases are lowercased, punctuation and articles (a, an, the) are removed, and extra spaces are collapsed. An answer is correct only if it equals one of the aliases after this step.
+
+**Labeling rules:** see [results/labeling_rules.md](results/labeling_rules.md).
+
+**Planned evaluation:** manual labels on 40 blind outputs and an LLM judge. The judge will be compared with the manual labels using a confusion matrix, precision, recall, F1, and Cohen's kappa.
 
 ## Results
 
-Not available yet.
+Final test results are not available yet.
 
 ## Limitations
 
 - The sample is small (50 test questions), so small differences between prompts may be due to chance.
 - Only one dataset and one answering model are tested.
+- TriviaQA aliases are not always reliable. For example, one question has the reference answer SW19, but its aliases also include SW15 and SW17.
+- Exact match can mark a correct answer as wrong when the wording is different, for example "Chris Columbus" instead of "Christopher Columbus".
