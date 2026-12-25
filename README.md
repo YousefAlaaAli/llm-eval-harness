@@ -9,7 +9,7 @@ LLM answers are hard to score automatically, because a correct answer can be wri
 - [x] Sampling (50 dev / 50 test)
 - [x] Answer generation with both prompts
 - [x] Exact match on dev
-- [ ] Manual labeling
+- [x] Manual labeling
 - [ ] LLM judge
 - [ ] Final evaluation on test
 
@@ -54,7 +54,9 @@ Run the notebooks in order: `01_sampling`, `02_answers`, `03_exact_match`. The a
 
 **Labeling rules:** see [results/labeling_rules.md](results/labeling_rules.md).
 
-**Planned evaluation:** manual labels on 40 blind outputs and an LLM judge. The judge will be compared with the manual labels using a confusion matrix, precision, recall, F1, and Cohen's kappa.
+**Manual labels:** I labeled 40 test outputs (20 per prompt, shuffled) as correct, incorrect, or abstained, using the labeling rules.
+
+**Planned evaluation:** an LLM judge, compared with the manual labels using a confusion matrix, precision, recall, F1, and Cohen's kappa.
 
 ## Results
 
@@ -66,3 +68,5 @@ Final test results are not available yet.
 - Only one dataset and one answering model are tested.
 - TriviaQA aliases are not always reliable. For example, one question has the reference answer SW19, but its aliases also include SW15 and SW17.
 - Exact match can mark a correct answer as wrong when the wording is different, for example "Chris Columbus" instead of "Christopher Columbus".
+- I was the only annotator. I chose the labels myself, and Gemini wrote the notes that explain them.
+- The labeling was not fully blind, because the answer length often shows which prompt was used.
