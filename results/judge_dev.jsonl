@@ -1,0 +1,100 @@
+{"question_id": "qw_8385", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the film as Appaloosa."}
+{"question_id": "odql_1190", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Botswana as the primary country where the Kalahari Desert is located."}
+{"question_id": "dpql_5542", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Annie as the other coach."}
+{"question_id": "bb_7939", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the color as gold, matching the reference answer."}
+{"question_id": "sfq_10890", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Arundhati Roy as the winner."}
+{"question_id": "wh_119", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Christopher Columbus, who shares a name with the director Chris Columbus."}
+{"question_id": "qz_3903", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified SW19 as the postcode area for the Wimbledon Championships."}
+{"question_id": "odql_10521", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Nikolai Rimsky-Korsakov as the composer."}
+{"question_id": "sfq_6051", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Anne as the mother of Mary, while accurately noting that her name is found in tradition/apocrypha rather than the canonical Bible."}
+{"question_id": "tc_2926", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the gluteus maximus as the large muscle of the buttocks and hip/thigh area."}
+{"question_id": "qz_6215", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the puppet as Lamb Chop."}
+{"question_id": "sfq_1917", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Amanda Barrie, who was a regular in Coronation Street and starred in Carry On Cleo."}
+{"question_id": "qb_4763", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Antonio Vivaldi as the composer."}
+{"question_id": "tc_1250", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Martina Hingis as the daughter of Melanie Molitor."}
+{"question_id": "qb_4801", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies London as the host city."}
+{"question_id": "qw_11463", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies that a natural satellite orbiting a planet is called a moon."}
+{"question_id": "sfq_5786", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model provides the specific species of Clematis that corresponds to those common names."}
+{"question_id": "qw_9487", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Saint Petersburg as the city to which the capital was moved."}
+{"question_id": "sfq_15759", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies India as the country and accurately corrects the premise that it is a Southeast Asian country."}
+{"question_id": "odql_11893", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Joseph Goebbels as the head of the ministry."}
+{"question_id": "bb_3992", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies that abecedarian refers to alphabetical order and provides additional accurate context regarding its use in poetry."}
+{"question_id": "bt_994", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Force 8 as the number describing a gale, while providing accurate additional context."}
+{"question_id": "sfq_24876", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Madonna as the singer of the theme tune."}
+{"question_id": "bt_1759", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies wampum as beads made from shells, matching the reference answer."}
+{"question_id": "wh_3946", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the group as Dr. Feelgood."}
+{"question_id": "wh_938", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies warfarin as the drug."}
+{"question_id": "qg_3962", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Sega Dreamcast as the console."}
+{"question_id": "bb_3958", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the character as Superman."}
+{"question_id": "wh_432", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies clocks and timepieces as the primary items collected by a horologist, providing a comprehensive and accurate list."}
+{"question_id": "qb_5851", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "qf_3745", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The quote is attributed to Jacqueline Kennedy Onassis, not Mae West."}
+{"question_id": "sfq_19566", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Jesse as the father of King David."}
+{"question_id": "jp_1846", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Colombia as the country Juan Valdez advertises coffee for."}
+{"question_id": "odql_1792", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the animal as a hedgehog."}
+{"question_id": "qw_601", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the board game as Go."}
+{"question_id": "qz_2589", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Historical records indicate that Wyatt Earp was never wounded by a bullet in any of his gunfights."}
+{"question_id": "tc_3039", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model provides accurate values that are consistent with the reference answer."}
+{"question_id": "bb_4422", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Spanish as the most commonly used language in Mexico."}
+{"question_id": "sfq_10536", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly states that Brahms composed 4 symphonies."}
+{"question_id": "dpql_1416", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The Knight's Tale is the first tale in The Canterbury Tales."}
+{"question_id": "odql_7938", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Prince Andrew as the member of the Royal Family."}
+{"question_id": "dpql_6283", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Solitaire is a synonym for Patience, and both are correct answers to the question."}
+{"question_id": "qb_10302", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Saturday Night Live as the television show."}
+{"question_id": "sfq_16856", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Bangladesh as the nation against which Sachin Tendulkar scored his 100th international century."}
+{"question_id": "qg_3302", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Ken Behring as the developer who tried to move the team to Anaheim."}
+{"question_id": "qw_13962", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer is more specific than the reference but accurately identifies the perpetrator as a Libyan national/intelligence officer."}
+{"question_id": "jp_3910", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Rothschild family as the answer."}
+{"question_id": "sfq_8381", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies 'webbed feet' as the characteristic feature of a palmiped."}
+{"question_id": "odql_1190", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "dpql_5542", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "sfq_10890", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "wh_119", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Chris Columbus is a common shortened version of Christopher Columbus and is the name of the director mentioned."}
+{"question_id": "qz_3903", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified SW19 as the postcode area for the Wimbledon Championships."}
+{"question_id": "odql_10521", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_6051", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "abstained", "reason": "The model explicitly stated that it does not know the answer."}
+{"question_id": "tc_2926", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "bb_5577", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "qw_8385", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified the film as Appaloosa."}
+{"question_id": "bb_7939", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "sfq_1917", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "tc_1250", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qb_4763", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "qb_4801", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified London as the host city."}
+{"question_id": "qw_11463", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies a natural satellite as a moon."}
+{"question_id": "sfq_15759", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies India as the country Nagaland is a state of, matching the reference answers."}
+{"question_id": "qz_6215", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "odql_11893", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "bb_3992", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Alphabetical' is explicitly listed as a reference answer."}
+{"question_id": "bt_994", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_24876", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "bt_1759", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Shell beads' accurately describes wampum and matches the reference answers."}
+{"question_id": "wh_3946", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "wh_938", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Warfarin is the correct answer and is listed in the reference answers."}
+{"question_id": "qg_3962", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Dreamcast' matches the reference answers."}
+{"question_id": "wh_432", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Clocks' is explicitly listed in the reference answers."}
+{"question_id": "qb_5851", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "qf_3745", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The quote is attributed to Jacqueline Kennedy Onassis, not Mae West."}
+{"question_id": "sfq_19566", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "odql_1792", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qw_601", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified the board game as Go."}
+{"question_id": "qz_2589", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Wyatt Earp is famously known for never having been wounded in a gunfight."}
+{"question_id": "tc_3039", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "40,075 kilometers is the approximate equatorial circumference of the Earth, which is equivalent to about 24,901 miles."}
+{"question_id": "sfq_10536", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "dpql_6283", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Solitaire is another common name for Patience, referring to the same category of single-player card games."}
+{"question_id": "qb_10302", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qg_3302", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "odql_8905", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly completed the name of the MLB team as the Texas Rangers."}
+{"question_id": "bb_5577", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Judaism' is explicitly listed in the reference answers and is correct."}
+{"question_id": "sfq_5786", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Clematis vitalba is the specific species of Clematis known by these common names."}
+{"question_id": "bb_3958", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer and is factually correct."}
+{"question_id": "bb_4422", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers and is factually correct."}
+{"question_id": "sfq_16856", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "odql_8905", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly completed the name of the MLB team as the Texas Rangers."}
+{"question_id": "odql_7938", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "jp_1846", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_8381", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Webbed feet' is explicitly listed as a reference answer."}
+{"question_id": "dpql_1416", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Knight as the owner of the first tale."}
+{"question_id": "jp_3910", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qw_13962", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Attributing the bombing to Libya is a correct general answer, as it was carried out by a Libyan national acting on behalf of the state."}
+{"question_id": "qw_9487", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Saint Petersburg' matches the reference answers."}
