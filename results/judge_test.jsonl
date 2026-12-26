@@ -1,0 +1,100 @@
+{"question_id": "wh_1291", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Daily Mirror and provides accurate updated information regarding his tenure."}
+{"question_id": "jp_1576", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Shaolin Temple, which matches the reference answers."}
+{"question_id": "odql_8062", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Leopoldville as the former name of Kinshasa."}
+{"question_id": "jp_3703", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Texas' matches the reference answers and is historically accurate."}
+{"question_id": "wh_2212", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model identifies Neville Chamberlain, but Sir Henry Campbell-Bannerman has a significantly longer surname."}
+{"question_id": "sfq_10948", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Sandown Park as the course where the race is run."}
+{"question_id": "qb_915", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the color of the cross on the Danish flag as white."}
+{"question_id": "qw_3390", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Winnipeg as the capital of Manitoba."}
+{"question_id": "bt_2065", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer correctly identifies Pudding Lane as the street where the Great Fire of London originated."}
+{"question_id": "wh_4167", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies 'hay fever' as the common name for seasonal allergic rhinitis, which matches the reference answers."}
+{"question_id": "sfq_16069", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies folate and folic acid as alternative names for vitamin B9."}
+{"question_id": "qb_2640", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Norman Mailer as the author of 'The Naked and the Dead'."}
+{"question_id": "dpql_5145", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Paul Gauguin as the artist, which matches the reference answers, and provides accurate additional details."}
+{"question_id": "odql_4457", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Alan Freed as the person who coined the term."}
+{"question_id": "qg_1094", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the text 'EAT ME' written on the cake."}
+{"question_id": "qw_5351", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the American Civil War as the war in which Quantrill's Raiders fought."}
+{"question_id": "qb_8861", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model provides the current currency (euro), while the reference answers are outdated."}
+{"question_id": "qz_5554", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the play as Hamlet."}
+{"question_id": "sfq_14106", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the Potsdam Conference as the meeting held in July 1945."}
+{"question_id": "odql_12923", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the White House as James Hoban's most famous work."}
+{"question_id": "sfq_5720", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Bakelite as the synthetic material and provides accurate supporting information."}
+{"question_id": "jp_412", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the liver as the organ affected by cirrhosis."}
+{"question_id": "wh_1552", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model states Betty Driver passed away in Bury, but the reference answers and factual records indicate she passed away in Stockport."}
+{"question_id": "tc_518", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies '48 Hrs.' as Eddie Murphy's first movie, which matches the reference answer."}
+{"question_id": "qb_7411", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the year as 1969, which matches the reference answer."}
+{"question_id": "sfq_9677", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Stalingrad as the city where Field Marshal Friedrich Paulus surrendered."}
+{"question_id": "qb_8699", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the color red as the object of ereuthophobia."}
+{"question_id": "odql_4402", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Nauru as the country formerly known as Pleasant Island and the smallest island nation."}
+{"question_id": "qb_4415", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Margot as the first name of Anne Frank's older sister."}
+{"question_id": "qw_13663", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model provides generic terms ('panellists', 'guests') instead of the specific name 'Bantermeisters' used by the show."}
+{"question_id": "sfq_21010", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Dandy Nichols as the actress who played Alf Garnett's wife."}
+{"question_id": "sfq_20647", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the work of literature as Moby-Dick."}
+{"question_id": "wh_1291", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_22693", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "odql_8062", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Léopoldville is the correct former name of Kinshasa."}
+{"question_id": "sfq_11174", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model provided Annabel Giles, but the correct host is Ann Widdecombe."}
+{"question_id": "odql_6232", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "1723 is the year Sir Joshua Reynolds was born, making it a year in his life."}
+{"question_id": "wh_2212", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "Neville Chamberlain's surname is shorter than Henry Campbell-Bannerman's."}
+{"question_id": "qb_915", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "bb_6847", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified Samoa as the country that uses the Tala."}
+{"question_id": "bt_3228", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "bt_2065", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "tb_366", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "wh_2133", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The catchphrase is associated with Les Dennis, not Bob Monkhouse."}
+{"question_id": "sfq_10948", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Sandown Park is the full name of the Sandown racecourse."}
+{"question_id": "sfq_14462", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Sally Ride as the first female American astronaut."}
+{"question_id": "jp_1576", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Shaolin Temple' is the full name of the monastery listed in the reference answers."}
+{"question_id": "qf_3026", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model states there is one groove per side, which equals two grooves total, matching the reference answer."}
+{"question_id": "sfq_16069", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Folic acid is a widely accepted alternative name for vitamin B9."}
+{"question_id": "odql_4457", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "odql_12923", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the White House as James Hoban's most famous work."}
+{"question_id": "tc_1348", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Owen MacLaren is credited with inventing the umbrella stroller, which is a type of baby buggy."}
+{"question_id": "tc_540", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the country as Japan."}
+{"question_id": "tc_1128", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qz_5554", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the play as Hamlet."}
+{"question_id": "wh_1552", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model answered Bury, but the correct town is Stockport."}
+{"question_id": "wh_2133", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The catchphrase is associated with Les Dennis, not Bob Monkhouse."}
+{"question_id": "qf_2971", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model provides a motive instead of the object used for the stabbing, which the reference answer identifies as a wedge of hard cheese."}
+{"question_id": "bb_6847", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Samoa as the country that uses the Tala."}
+{"question_id": "dpql_1550", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model identifies the species as Scotch pine, whereas the traditional species is the Norway spruce."}
+{"question_id": "qw_7653", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the maximum time as 5 years, which matches the reference answer."}
+{"question_id": "qb_8699", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qb_4415", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "sfq_21010", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "bb_3981", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies 120 steps per minute as the standard cadence."}
+{"question_id": "qf_3026", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "qw_5351", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_14106", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer exactly."}
+{"question_id": "bb_3981", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model answer 116 does not match the reference answer of 120."}
+{"question_id": "sfq_20244", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Elizabeth I as the last reigning Tudor monarch."}
+{"question_id": "odql_6232", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model provided a year (1768) that falls within the painter's lifespan and correctly described a significant event from that year."}
+{"question_id": "sfq_14462", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "qb_7411", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "qw_13663", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The participants in QI are known as Bantermeisters, not Elves."}
+{"question_id": "bt_3228", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Ravi Shankar as the father of Norah Jones."}
+{"question_id": "qg_1094", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "sfq_5720", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "Parkesine was a semi-synthetic plastic, whereas Bakelite was the first fully synthetic plastic and is the intended answer."}
+{"question_id": "jp_412", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the liver as the organ that suffers from cirrhosis."}
+{"question_id": "sfq_11174", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model identifies Dara Ó Briain as the host, but the correct host is Ann Widdecombe."}
+{"question_id": "tc_518", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "48 Hrs. is a common abbreviation for 48 Hours, which is the correct movie."}
+{"question_id": "sfq_22693", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the first name as Edward, which matches the reference answers."}
+{"question_id": "odql_4402", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Nauru as the smallest island country, formerly known as Pleasant Island."}
+{"question_id": "qw_7653", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer and is factually correct."}
+{"question_id": "qb_8861", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Lithuania adopted the Euro as its currency on January 1, 2015, making the reference answers outdated."}
+{"question_id": "qb_2640", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answer."}
+{"question_id": "bb_848", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Idli' matches the reference answers."}
+{"question_id": "wh_4167", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Hay fever' is a direct match for the most common term listed in the reference answers."}
+{"question_id": "bb_848", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the dish as Idli, which matches the reference answers."}
+{"question_id": "sfq_20244", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Queen Elizabeth I as the last reigning Tudor monarch."}
+{"question_id": "tc_1348", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the item as a foldable baby stroller/buggy."}
+{"question_id": "tc_540", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified the country as Japan."}
+{"question_id": "tc_1128", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Roger Corman as the director who played the FBI Director."}
+{"question_id": "sfq_20647", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies the work as Moby-Dick."}
+{"question_id": "dpql_5145", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer matches the reference answers."}
+{"question_id": "dpql_1550", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model answered 'Scots pine', but the traditional species is the Norway spruce."}
+{"question_id": "sfq_9677", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identified Stalingrad as the city where Field Marshal Friedrich Paulus surrendered."}
+{"question_id": "qf_2971", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "incorrect", "reason": "The model describes the outcome of the stabbing rather than the object used, which was a wedge of hard cheese."}
+{"question_id": "tb_366", "prompt": "A", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model correctly identifies Ken Burns as the filmmaker associated with the effect."}
+{"question_id": "jp_3703", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "The model answer 'Texas' matches the reference answers and is historically accurate."}
+{"question_id": "qw_3390", "prompt": "B", "judge_model": "gemma-4-31b-it", "label": "correct", "reason": "Winnipeg is the capital of Manitoba."}
