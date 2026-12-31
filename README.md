@@ -4,7 +4,7 @@
 
 LLM answers are hard to score automatically, because a correct answer can be written in many ways. This project compares exact match and an LLM judge on closed-book TriviaQA questions, and checks the judge against my own labels. It also compares two prompts.
 
-**Status:** first results are ready. Error analysis is still in progress.
+**Status:** completed
 
 - [x] Sampling (50 dev / 50 test)
 - [x] Answer generation with both prompts
@@ -12,7 +12,7 @@ LLM answers are hard to score automatically, because a correct answer can be wri
 - [x] Manual labeling
 - [x] LLM judge
 - [x] Final evaluation on test
-- [ ] Error analysis
+- [x] Error analysis
 
 ## Setup
 
@@ -78,6 +78,19 @@ The large exact match gap mostly reflects answer format: prompt A gives long sen
 | Independent check (no AI)                 | 20  | 19/20     | 1.00      | 0.94   | 0.97 | 0.77          |
 
 On the 20-item check, the judge and I disagreed on one answer (the QI question). After seeing the judge's label and checking a fan wiki, I now agree with the judge. The reported numbers use my original label.
+
+## Error analysis
+
+The 18 outputs that the judge marked as incorrect (dev and test together) were grouped by hand:
+
+| Category           | Prompt A | Prompt B |
+| ------------------ | -------- | -------- |
+| Wrong fact         | 7        | 9        |
+| Misread question   | 1        | 0        |
+| Ambiguous question | 0        | 1        |
+
+- **Wrong fact:** asked who hosts the TV quiz show "Cleverdicks", the model answered "Annabel Giles", but the reference is "Ann Widdecombe".
+- **Misread question:** asked what a Paris grocer stabbed his wife with, the model explained why he did it (she refused to make coffee), but the reference is "a wedge of hard cheese".
 
 ## Limitations
 

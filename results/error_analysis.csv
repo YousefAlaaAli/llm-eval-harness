@@ -1,0 +1,23 @@
+prompt,question,value,answer,category
+A,Who said sex is a bad thing it rumples the clothes?,Jacqueline Kennedy Onassis,This famous quote is attributed to the legendary actress **Mae West**.,wrong fact
+B,Who said sex is a bad thing it rumples the clothes?,Jacqueline Kennedy Onassis,Mae West,wrong fact
+A,A Paris grocer was jailed for two years in 1978 stabbing wife what?,A wedge of hard cheese,"Based on historical news reports from November 1978, a Paris grocer was jailed for two years after stabbing his wife **because she refused to make him a cup of coffee.** 
+
+*(Note: The bizarre case made international headlines at the time, with the grocer reportedly telling the court that his wife's refusal to make the coffee was the ""last straw"" in their marriage.)*",misread question
+A,Who hosts the TV quiz show 'Cleverdicks'?,Ann Widdecombe,The TV quiz show 'Cleverdicks' was hosted by **Dara Ó Briain**.,wrong fact
+A,Which 20th century British prime minister had the longest surname ?,CAMPBELL-BANNERMAN,The 20th-century British prime minister with the longest surname is **Neville Chamberlain** (whose surname has 11 letters).,wrong fact
+A,"Which T.V. Quiz show host used the catchphrase :- If its' up there, I'll give you the money myself ?",LES DENNIS,"The TV quiz show host who used the catchphrase ""If it's up there, I'll give you the money myself"" is **Bob Monkhouse**. 
+
+He famously used this phrase on the British game show ***Family Fortunes*** (which he hosted from 1980 to 1983) whenever a contestant suggested an answer that wasn't on the board, playfully implying confidence in the survey's results.",wrong fact
+A,In which town in Greater Manchester did Coronation Street actress Betty Driver sadly pass away recently?,STOCKPORT,"Betty Driver sadly passed away in **Bury**, Greater Manchester (specifically at the Cheshire Home in the Brandlesholme area of the town) on October 15, 2011.",wrong fact
+A,"In Britain, a Christmas tree is traditionally of what species? (Two words.)",NORWAY SPRUCE,Scotch pine (or Scots pine),wrong fact
+A,"""Under what name are the participants in the UK TV series """"QI"""" currently known?""",Bantermeisters,The participants in the UK TV series *QI* are currently known as **panellists** (or **guests**).,wrong fact
+B,A Paris grocer was jailed for two years in 1978 stabbing wife what?,A wedge of hard cheese,To death,wrong fact
+B,Who hosts the TV quiz show 'Cleverdicks'?,Ann Widdecombe,Annabel Giles,wrong fact
+B,Which 20th century British prime minister had the longest surname ?,CAMPBELL-BANNERMAN,Neville Chamberlain,wrong fact
+B,"Which T.V. Quiz show host used the catchphrase :- If its' up there, I'll give you the money myself ?",LES DENNIS,Bob Monkhouse,wrong fact
+B,Generally the standard steps per minute for a military 'quick march' pace is?,120,116,wrong fact
+B,What was the name given to the synthetic material which was the fore-runner to today's modern plastic?,BAKELITE,Parkesine,ambiguous question
+B,In which town in Greater Manchester did Coronation Street actress Betty Driver sadly pass away recently?,STOCKPORT,Bury,wrong fact
+B,"In Britain, a Christmas tree is traditionally of what species? (Two words.)",NORWAY SPRUCE,Scots pine,wrong fact
+B,"""Under what name are the participants in the UK TV series """"QI"""" currently known?""",Bantermeisters,Elves,wrong fact
