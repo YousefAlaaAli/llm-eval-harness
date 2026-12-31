@@ -4,16 +4,6 @@
 
 LLM answers are hard to score automatically, because a correct answer can be written in many ways. This project compares exact match and an LLM judge on closed-book TriviaQA questions, and checks the judge against my own labels. It also compares two prompts.
 
-**Status:** completed
-
-- [x] Sampling (50 dev / 50 test)
-- [x] Answer generation with both prompts
-- [x] Exact match
-- [x] Manual labeling
-- [x] LLM judge
-- [x] Final evaluation on test
-- [x] Error analysis
-
 ## Setup
 
 Requires Python 3.11+ and a Gemini API key from Google AI Studio.
